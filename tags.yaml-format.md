@@ -26,3 +26,18 @@ place:
 ```yaml
 boundary: yes
 ```
+
+# Sample `tags.yaml` file
+
+```yaml
+place:
+  - continent
+  - country
+  - city
+boundary: yes
+admin_level: yes
+amenity:
+  - cafe
+  - bar
+  - pub
+```
